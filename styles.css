@@ -1,0 +1,252 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  overflow-x: hidden;
+  background-color: rgba(232, 229, 229, 0.878);
+}
+main{
+  width: 80%;
+  margin: auto;
+  align-items: center;
+  border-radius: 30%;
+  
+}
+h1{
+  text-align: center;
+  margin: 3rem auto;
+  font-size: 4rem;
+}
+h1 img{
+  width: 16%;
+  transform: rotate(-33deg);
+}
+fieldset{
+  text-align: center;
+  border: none;
+}
+input{
+  font-size: large;
+  padding: 0.5rem;
+  font-weight: bold;
+  border-right: none;
+  border-radius: 2.5px;
+}
+.search-img{
+  width: 15px;
+}
+#searchBtn{
+  font-size: large;
+  padding: 0.5rem;
+  font-weight: bold;
+  position: relative;
+  right: 2rem;
+  border-left: none;
+  border-radius: 2.5px;
+  background-color: white;
+}
+#searchBtn:hover{
+  background-color: grey;
+  cursor: pointer;
+}
+.random-btn{
+  font-size: large;
+  padding: 0.5rem;
+  font-weight: bold;
+  position: relative;
+  border: rgb(222, 105, 16) solid 2px;
+  border-radius: 2.5px;
+  color: white;
+  background-color: rgb(222, 105, 16);
+  right: 2.2rem;
+}
+.random-btn:hover{
+  background-color:  rgb(158, 78, 16);
+  border:  rgb(158, 78, 16) solid 2px;
+  cursor: pointer;
+}
+
+section{
+  border: 2px solid gainsboro;
+  padding: 2rem;
+  padding-left: 5rem;
+  box-shadow: 0 0 10px rgb(203, 200, 200), 0 0 10px rgb(184, 182, 182);
+  margin: 1rem;
+  gap: 5rem;
+  border-radius: 2%;
+  background-color: white;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, auto));
+}
+.recipe-detail, .fav-card{
+  width: 100%;
+}
+h3{
+  font-size: 2rem;
+}
+.recipe-detail img, .fav-card img{
+  width: 100%;
+  max-width: 350px;
+  border: 3.5px solid gainsboro;
+  box-shadow: 0 0 10px gainsboro, 0 0 10px gray;
+  border-radius: 5%;
+  margin-bottom: 2.5rem;
+}
+.recipe{
+  margin-top: 5rem;
+}
+span{
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: underline;
+  margin-right: 1rem;
+
+}
+.detail{
+  color: rgb(222, 105, 16);
+}
+.recipe-ingr{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(0.5px, auto));
+}
+.recipe-ingr ul, .recipe-ingr ol{
+  margin-top: 3rem;
+  position: relative;
+  right: 8rem;
+}
+.recipe-ingr ul li, .recipe-ingr ol li{
+  margin-bottom: 6px;
+  font-weight: 530;
+}
+.favoritesBtn, #displayfavoritesBtn{
+  font-size: 1.3rem;
+  padding: 0.5rem;
+  font-weight: bold;
+  position: relative;
+  border: rgb(222, 105, 16) solid 2px;
+  border-radius: 5px;
+  color: white;
+  background-color: rgb(222, 105, 16);
+  margin-top: 1.5rem;
+  
+}
+button{
+  
+  transition: 0.5s;
+}
+button:hover{
+  cursor: pointer;
+  transform: scale(1.2);
+
+
+}
+#favorites{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, auto));
+  position: relative;
+  right: 28rem;
+  margin-top: 5rem ;
+  gap: 5rem;
+}
+#favoritesSection{
+  opacity: 0;
+}
+.favoritesP{
+  font-size: xx-large;
+  font-style: italic;
+  color: rgb(222, 105, 16);;
+}
+
+/*RESPONSIVE*/
+
+@media(max-width:760px){
+  fieldset{
+    max-width: 90%;
+    margin-left: 1rem;
+}
+.random-btn{
+  left:1.9rem;
+  margin-top: 0.8rem;
+  width: 68%;
+}
+
+section{
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, auto));
+}
+.recipe-ingr ul, .recipe-ingr ol{
+  right: 6rem;
+}
+.recipe{
+  margin-top: 0.1rem;
+}
+h1{
+  text-align: center;
+  margin: 3rem auto;
+  font-size: 3rem;
+}
+
+#favorites{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(1fr, auto));
+  position: relative;
+  right: -3rem;
+  margin-top: -3rem ;
+  gap:2 rem;
+}
+#favorites h3{
+  font-size: 1.3rem;
+}
+.fav-card img{
+  width: 60%;
+  max-width: 350px;
+  border: 3.5px solid gainsboro;
+  box-shadow: 0 0 10px gainsboro, 0 0 10px gray;
+  border-radius: 5%;
+  margin-bottom: 2.5rem;
+}
+
+}
+@media(max-width:565px){
+  
+h1{
+  margin: 1rem auto;
+  margin-top: 2rem;
+  font-size: 1.5rem;
+}fieldset{
+    margin-left: 0.1rem;
+}
+#searchBtn{
+  bottom:3.3rem;
+  left: 13rem;
+}
+.random-btn{
+  left:-1rem;
+
+  margin-top: 0.8rem;
+  width: 70%;
+}
+section{
+  padding: 0.1rem;
+  padding-left: 1.3rem;
+  padding-right: 1.3rem;
+  margin: 0rem;
+  gap: 1rem;
+  font-size: smaller;
+  width: 100%;
+}
+.recipe-detail img{
+  width: 90%;
+  max-width: 350px;
+  border: 3.5px solid gainsboro;
+  box-shadow: 0 0 10px gainsboro, 0 0 10px gray;
+  border-radius: 5%;
+  margin-bottom: 2.5rem;
+}
+.recipe-inst p{
+  width: 90%;
+}
+.recipe-ingr ul, .recipe-ingr ol{
+  right: 5rem;
+}
+}
